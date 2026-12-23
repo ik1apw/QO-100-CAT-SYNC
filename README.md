@@ -1,6 +1,6 @@
 # QO-100 Dual CAT Sync
 
-** Windows Full-duplex dual-radio CAT synchronization utility for QO-100 and linear satellite transponder operations.**  
+** Windows and Mac Full-duplex dual-radio CAT synchronization utility for QO-100 and linear satellite transponder operations.**  
 Developed by **IK1APW** — [github.com/ik1apw](https://github.com/ik1apw)
 
 ---
